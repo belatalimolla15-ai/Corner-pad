@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CornerPad Mouse</string>
+    <string name="accessibility_service_description">Shows a PC-style virtual cursor and corner trackpad over every app so you can move, tap-click any button, long-press, scroll, and press Back or Home anywhere on your phone.</string>
+</resources>
